@@ -2,23 +2,17 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
-First, run the development server:
+להוריד GIT שיהיה לכם במחשב (זה בשביל הפקודות)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+להוריד NODE JS
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+GIT CLONE - (שם את הקובץ אצלך במחשב הלוקאלי)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+CD - (כניסה לקובץ תרשום את הנתיב בדרך כלל כפתור TAB ישלים לך אוטמטית)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+NPM INSTALL - (מוריד את הספריות ואת המודלים שיש בינתיים)
+
+NPM RUN DEV - (מריץ את הפרוייקט)
 
 ## Learn More
 
