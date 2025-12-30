@@ -46,6 +46,15 @@ export default function Home() {
     window.open(url, '_blank');
   };
 
+  const handleSubmit = () => {
+    if (uploadedFiles.length === 0) {
+      alert('אנא העלה לפחות קובץ אחד');
+      return;
+    }
+    // TODO: Add submit logic here
+    console.log('Submitting files:', uploadedFiles);
+  };
+
   const formatFileSize = (bytes: number) => {
     if (bytes < 1024) return bytes + ' B';
     if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
@@ -90,20 +99,26 @@ export default function Home() {
           </p>
 
           {uploadedFiles.length > 0 && (
-            <div className={styles.filesContainer}>
-              <h3 className={styles.filesTitle}>קבצים שהועלו:</h3>
-              {uploadedFiles.map((file, index) => (
-                <div key={index} className={styles.fileItem}>
-                  <button className={styles.fileInfo} onClick={() => openFile(file.url)}>
-                    <div className={styles.fileIcon}>📄</div>
-                    <div className={styles.fileDetails}>
-                      <div className={styles.fileName}>{file.name}</div>
-                      <div className={styles.fileSize}>{formatFileSize(file.size)}</div>
-                    </div>
-                  </button>
-                </div>
-              ))}
-            </div>
+            <>
+              <div className={styles.filesContainer}>
+                <h3 className={styles.filesTitle}>קבצים שהועלו:</h3>
+                {uploadedFiles.map((file, index) => (
+                  <div key={index} className={styles.fileItem}>
+                    <button className={styles.fileInfo} onClick={() => openFile(file.url)}>
+                      <div className={styles.fileIcon}>📄</div>
+                      <div className={styles.fileDetails}>
+                        <div className={styles.fileName}>{file.name}</div>
+                        <div className={styles.fileSize}>{formatFileSize(file.size)}</div>
+                      </div>
+                    </button>
+                  </div>
+                ))}
+              </div>
+              
+              <button className={styles.submitButton} onClick={handleSubmit}>
+                שלח מסמכים
+              </button>
+            </>
           )}
         </div>
       </main>
