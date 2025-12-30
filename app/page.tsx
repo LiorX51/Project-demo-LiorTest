@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import styles from "./upload.module.css";
 
 interface UploadedFile {
@@ -12,7 +12,19 @@ interface UploadedFile {
 
 export default function Home() {
   const [uploadedFiles, setUploadedFiles] = useState<UploadedFile[]>([]);
-  
+
+  useEffect(() => {
+    callDB();
+  }, []);
+
+  const callDB = async () => {
+    const res = await fetch("/api/db", {
+      method: "GET",
+      headers: { "Content-Type": "application/json" },
+    });
+    console.log(await res.json());
+  };
+
   const handleFileUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
     const files = e.target.files;
     if (files && files.length > 0) {
