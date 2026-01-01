@@ -12,7 +12,20 @@ CD - (כניסה לקובץ תרשום את הנתיב בדרך כלל כפתו�
 
 NPM INSTALL - (מוריד את הספריות ואת המודלים שיש בינתיים)
 
+ollama serve
+# Or click Ollama icon in system tray
+# Runs on http://localhost:11434
+
 NPM RUN DEV - (מריץ את הפרוייקט)
+
+1. Go to: https://ollama.com/download
+2. Click "Download for Windows" → OllamaSetup.exe (50MB)
+3. Double-click OllamaSetup.exe → Install (no admin needed)
+4. ✅ Done! Runs in system tray
+cmd: ollama pull llama3.2
+ollama --version - verify Installation
+
+
 
 ## Learn More
 
